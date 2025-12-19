@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500&display=swap" rel="stylesheet">
+        <link href="styles.css" rel="stylesheet">
+        <title>Trivia!</title>
+        <script>
+            // code to check answers to questions
+            document.addEventListener('DOMContentLoaded', function() {
+              let button = document.querySelector('button');
+              let answer = document.querySelector('.prompt');
+              answer.style.visibility = 'hidden';
+              document.querySelector('.correct').addEventListener('click', function() {
+                  button.style.backgroundColor = 'green';
+                  button.style.color = 'white';
+                  answer.textContent = 'Correct!';
+                  answer.style.visibility = 'visible';
+              });
+              document.querySelectorAll('.incorrect').forEach(function(button) {
+                  button.addEventListener('click', function() {
+                    button.style.backgroundColor = 'red';
+                    button.style.color = 'white';
+                    answer.textContent = 'Incorrect';
+                    answer.style.visibility = 'visible';
+                  });
+              });
+              let answer2 = document.querySelector('.prompt2');
+              answer2.style.visibility = 'hidden';
+              let input = document.querySelector('input');
+              document.querySelector('#check').addEventListener('click', function() {
+                  let name = document.querySelector('#check');
+                  if (input.value.toLowerCase() == 'dns' || input.value.toLowerCase() == 'domain name system') {
+                      input.style.backgroundColor = 'green';
+                      input.style.color = 'white';
+                      answer2.textContent = 'Correct!';
+                      answer2.style.visibility = 'visible';
+                  }
+                  else {
+                      input.style.backgroundColor = 'red';
+                      input.style.color = 'white';
+                      answer2.textContent = 'Incorrect';
+                      answer2.style.visibility = 'visible';
+                  }
+              });
+
+            });
+
+        </script>
+    </head>
+    <body>
+        <div class="header">
+            <h1>Trivia!</h1>
+        </div>
+
+        <div class="container">
+            <div class="section">
+                <h2>Part 1: Multiple Choice </h2>
+                <hr>
+                <!-- multiple choice question here -->
+                <h3>Which cli tool is used to display the contents of a file?</h3>
+                <div class="prompt"></div>
+                <button class="correct">cat</button>
+                <button class="incorrect">ls</button>
+                <button class="incorrect">grep</button>
+                <button class="incorrect">chmod</button>
+                <button class="incorrect">touch</button>
+                <button class="incorrect">wget</button>
+            </div>
+
+            <div class="section">
+                <h2>Part 2: Free Response</h2>
+                <hr>
+                <!-- free response question here -->
+                <h3>Which protocol is primarily responsible for translating human-friendly domain names (like www.example.com) into IP addresses in the TCP/IP model?</h3>
+                <div class="prompt2"></div>
+                <input type="text"></input>
+                <button id="check">Check Answer</button>
+            </div>
+        </div>
+    </body>
+</h>

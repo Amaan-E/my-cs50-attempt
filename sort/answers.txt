@@ -1,0 +1,17 @@
+sort1 uses: BubbleSort
+
+How do you know?:
+Takes less time to go through already sorted.
+Takes more time to go through reverse.
+
+sort2 uses: MergeSort
+
+How do you know?:
+It is the fastest.
+Takes about same time for all combination of inputs.
+
+sort3 uses: SelectionSort
+
+How do you know?:
+It does not match others.
+Takes same time for all cases.

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-SgOJa3DmI69IUzQ2PVdRZhwQ+dy64/BUtbMJw1MZ8t5HZApcHrRKUc4W0kG879m7" crossorigin="anonymous">
+        <link href="styles.css" rel="stylesheet">
+        <!-- Inter -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Showcase - AE's Blog</title>
+
+        <link href="playground.css" rel="stylesheet">
+        <script type="module" src="showcase.js"></script>
+    </head>
+
+    <body>
+        <div class="container">
+            <header class="d-flex flex-wrap justify-content-center py-3 mb-4 border-bottom">
+                <a href="/" class="align-items-center mb-3 mb-md-0 me-md-auto link-body-emphasis text-decoration-none">
+                    <svg class="bi me-2" width="40" height="32" aria-hidden="true">
+                        <use xlink:href="#" />
+                    </svg>
+                    <span class="fs-4">AE's Blog</span>
+                </a>
+
+                <ul class="nav nav-pills">
+                    <li class="nav-item"><a href="" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="showcase.html" class="nav-link active" aria-current="page">Showcase</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                </ul>
+            </header>
+        </div>
+        <main>
+            <article>
+                <h1>Showcase</h1>
+                <hr>
+                <section>
+                    <h2>Red Room Rampage</h2>
+                    <img src="images/red_room_rampage.png" alt="Red Room Ramapage written in Twin Peak's font and its famous red room curtains." class="img-fluid">
+                    <p>
+                        Created this as part of CS50's week 0 using <a href="https://scratch.mit.edu/" target="_blank">Scratch</a>.
+                    </p>
+                    <img src="images/red_room_rampage_gameplay.png" alt="A desert eagle pointing at various cutouts of Bob from Twin Peaks with a timer at left-bottom." class="img-fluid">
+                    <p>
+                        Started out with a 2d top down shooter but ended up with a first person target practice shooter with a theme of <a href="https://en.wikipedia.org/wiki/Twin_Peaks" target="_blank">Twin Peaks.</a>
+                        I do not know if there are any other first person based scratch games but I tried to create something original and unique.
+                        Shooting Bob before the timer runs out increases hit points and shooting Annie reduces time. Theres even a easter egg if you score high enough.
+                    </p>
+
+                    <p>
+                        It taught me to use scaling to give the illusion of a 3d environment.
+                        Learned a lot of core programming with this project and got stuck with a timer and deduction logic for a while. Even though it might not have the best implementations it taught me a lot.
+                    </p>
+                    <div class="ratio ratio-16x9">
+                        <iframe src="https://scratch.mit.edu/projects/1176287078/embed" allowfullscreen></iframe>
+                    </div>
+                    <p>You can play it <a href="https://scratch.mit.edu/projects/1176287078" target="_blank">here</a>.</p>
+                </section>
+
+                <section>
+                    <h2>Artwork</h2>
+                    <img src="images/artwork.png" alt="Artwork in GTA style of Comet from GTA Vice City driving on the Leaf Link's Bridge towards Little Haiti." class="img-fluid">
+                    <p>
+                        Created this artwork when I bored. It is based on the beta version of <a href="https://gta.fandom.com/wiki/Comet#Grand_Theft_Auto:_Vice_City" target="_blank">Comet</a>.
+                        <br>
+                        <a href="images/artwork.png" download>Download</a>
+                    </p>
+                </section>
+                <section>
+                    <h2>Playground</h2>
+                    <p>Some Javascript practice.</p>
+                    <hr>
+                    <div class="hello">
+                        <input type="text" placeholder="Enter your name">
+                        <button type="submit">Enter</button>
+                    </div>
+                    <hr>
+                    <div class="facts">
+                        <button id="fact" type="button">Fact</button>
+                    </div>
+                    <hr>
+                    <p>Try clicking below and then pressing <kbd>w</kbd> <kbd>a</kbd> <kbd>s</kbd> <kbd>d</kbd></p>
+                    <canvas width="480" height="320" tabindex="0"></canvas>
+                </section>
+            </article>
+        </main>
+        <div class="container">
+            <footer class="d-flex flex-wrap justify-content-between align-items-center py-3 my-4 border-top">
+                <div class="col-md-4 d-flex align-items-center">
+                    <a href="/" class="mb-3 me-2 mb-md-0 text-body-secondary text-decoration-none lh-1" aria-label="Bootstrap">
+                        <svg class="bi" width="30" height="24" aria-hidden="true">
+                            <use xlink:href="#bootstrap" />
+                        </svg>
+                    </a>
+                    <span class="mb-3 mb-md-0 text-body-secondary">Created by AE</span>
+                </div>
+
+                <!-- <ul class="nav col-md-4 justify-content-end list-unstyled d-flex">
+          <li class="ms-3"><a class="text-body-secondary" href="#" aria-label="Instagram"><svg class="bi" width="24" height="24" aria-hidden="true"><use xlink:href="#instagram"/></svg></a></li>
+          <li class="ms-3"><a class="text-body-secondary" href="#" aria-label="Facebook"><svg class="bi" width="24" height="24"><use xlink:href="#facebook"/></svg></a></li>
+        </ul> -->
+            </footer>
+        </div>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.bundle.min.js" integrity="sha384-k6d4wzSIapyDyv1kpU366/PK5hCdSbCRGRCMv+eplOQJWyd1fbcAu9OCUj5zNLiq" crossorigin="anonymous"></script>
+    </body>
+
+</html>

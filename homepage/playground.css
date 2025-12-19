@@ -1,0 +1,17 @@
+.hello {
+    font-family: "Inter", sans-serif;
+
+}
+
+button,
+input {
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+    border: 2px solid grey;
+    padding: 0 2%;
+}
+
+canvas {
+    border: 2px solid lightgrey;
+}

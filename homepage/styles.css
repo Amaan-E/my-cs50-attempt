@@ -1,0 +1,162 @@
+#welcome {
+    font-family:
+        "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans",
+        Arial, sans-serif;
+    font-size: 5rem;
+    text-shadow: 0.2rem 0.2rem 0.1rem black;
+}
+
+@media (max-width: 600px) {
+    #welcome {
+        font-size: 2rem;
+        text-shadow: 0.1rem 0.1rem 0.05rem black;
+    }
+}
+
+.card-group {
+    width: 70%;
+    margin: 0 auto;
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    /* font-weight: <weight>; */
+    font-style: normal;
+    max-width: 700px;
+}
+
+.nav-pills {
+    color: black;
+}
+
+.nav-link {
+    color: black;
+}
+
+a:hover {
+    text-decoration: none;
+}
+
+.wiki {
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    overflow-wrap: break-word;
+    padding: 0 2% 2% 2%;
+    /* margin: 0 0.5rem 0 2rem; */
+    margin: auto;
+    /*max-width: 650px;*/
+    max-width: 700px;
+    align-content: center;
+    justify-content: center;
+}
+
+h2 {
+    border-bottom: 0.01rem solid black;
+    font-size: 150%;
+}
+
+
+
+pre+code {
+    color: seagreen;
+}
+
+dd {
+    padding-top: 0.5%;
+    font-family: sans-serif;
+}
+
+.var {
+    color: green;
+}
+
+.navbar-toggler {
+    position: fixed;
+    top: 2%;
+    left: 2%;
+    width: 12%;
+    height: 5%;
+    background-color: #fff;
+}
+
+@media (min-width: 600px) {
+    .navbar {
+        display: none;
+    }
+
+}
+
+@media (max-width: 600px) {
+    #menu {
+        display: none;
+    }
+
+    article {
+        padding: 2%;
+    }
+
+    .wiki {
+        padding: 2%;
+    }
+}
+
+#menu {
+    position: fixed;
+    left: 7%;
+    top: 15%;
+    bottom: 12%;
+    overflow-y: auto;
+}
+
+
+.list-group-item.active :first-child {
+    color: white;
+}
+
+.list-group-item.active {
+    background-color: black;
+    border-color: black;
+}
+
+.list-group *:first-child {
+    color: black;
+    text-decoration: none;
+}
+
+.navbar-toggler:focus {
+    box-shadow: 0 0 0 0;
+}
+
+.active {
+    font-weight: bold;
+}
+
+article {
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    /* font-weight: <weight>; */
+    font-style: normal;
+    line-height: 1.5;
+    /* margin-bottom: 1em; */
+    padding: 0 3% 3% 3%;
+    margin: auto;
+    max-width: 700px;
+    align-content: center;
+    justify-content: center;
+}
+
+img {
+    border: none;
+}
+
+#welcomel {
+    --bs-card-border-color: 0;
+}
+
+.hightlight {
+    background-color: yellow;
+}
+
+.nav-pills .nav-link.active,
+.nav-pills .show>.nav-link {
+    background-color: black;
+}

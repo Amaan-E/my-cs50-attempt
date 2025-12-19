@@ -1,0 +1,4 @@
+I could also include some of the other parameters from the database such as loudness, speechiness, key and tempo and take their average to determine a person's Aura from the database of top 100 songs.
+
+I think the current data will never truly reflect a person's Aura. Instead, a better way to improve the data on Aura would be the ask the questions while they use spotify and choose songs to play where in they answer certain questions such as before/after mood, did this song take them to some historical event, what users feel when they play certain songs, do they prefer dancing to this song,etc when they choose songs so that we have data that is more suited to better define the Aura of a person.
+

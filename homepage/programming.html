@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+    <head>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-SgOJa3DmI69IUzQ2PVdRZhwQ+dy64/BUtbMJw1MZ8t5HZApcHrRKUc4W0kG879m7" crossorigin="anonymous">
+        <link href="styles.css" rel="stylesheet">
+        <!-- Inter -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+        <meta name="viewport" content="width=device-width">
+        <meta charset="utf-8">
+        <title>Programming Notes - AE's Blog</title>
+        <script type="module" src="programming.js"></script>
+    </head>
+
+    <body>
+        <div class="container">
+            <header class="d-flex flex-wrap justify-content-center py-3 mb-4 border-bottom">
+                <a href="/" class="align-items-center mb-3 mb-md-0 me-md-auto link-body-emphasis text-decoration-none">
+                    <svg class="bi me-2" width="40" height="32" aria-hidden="true">
+                        <use xlink:href="#" />
+                    </svg>
+                    <span class="fs-4">AE's Blog</span>
+                </a>
+
+                <ul class="nav nav-pills">
+                    <li class="nav-item"><a href="/" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="showcase.html" class="nav-link">Showcase</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                </ul>
+            </header>
+        </div>
+        <main>
+            <nav class="navbar">
+                <div class="container-fluid">
+                    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+                        <div class="offcanvas-header">
+                            <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Programming</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                        </div>
+                        <div class="offcanvas-body">
+                            <!-- <form class="d-flex mt-3" role="search">
+                      <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                      <button class="btn btn-outline-success" type="submit">Search</button>
+                    </form> -->
+                            <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+                                <li class="nav-item">
+                                    <a class="nav-link active" href="#Initialization">Initialization</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#Undefined_B">Undefined behaviour</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#Expression">Expression</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#Variables">Variables</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#Functions">Functions</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#Strings">Strings</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#Command">Command line arguments</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#Structures">Structures</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#Enumerations">Enumerations</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#Break_down_prog">Breaking down programs</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#Casts">C++ casts</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+            <div id="menu">
+                <ul class="list-group">
+                    <li class="list-group-item active" aria-current="true"><a href="#Initialization">Initialization</a></li>
+                    <li class="list-group-item"><a href="#Undefined_B">Undefined behaviour</a></li>
+                    <li class="list-group-item"><a href="#Expression">Expression</a></li>
+                    <li class="list-group-item"><a href="#Variables">Variables</a></li>
+                    <li class="list-group-item"><a href="#Functions">Functions</a></li>
+                    <li class="list-group-item"><a href="#Strings">Strings</a></li>
+                    <li class="list-group-item"><a href="#Command">Command line arguments</a></li>
+                    <li class="list-group-item"><a href="#Structures">Structures</a></li>
+                    <li class="list-group-item"><a href="#Enumerations">Enumerations</a></li>
+                    <li class="list-group-item"><a href="#Break_down_prog">Breaking down programs</a></li>
+                    <li class="list-group-item"><a href="#Casts">C++ casts</a></li>
+                    <li class="list-group-item"><a href="#Stages">Stages</a></li>
+                </ul>
+            </div>
+            <div class="wiki">
+                <section>
+                    <h1>Programming Notes</h1>
+                    <hr>
+                    <p>Sources: <a href="http://knking.com/books/c2/index.html" target="_blank">C Programming: A Modern Approach</a> and <a href="https://www.learncpp.com/" target="_blank">LearnCpp</a>.</p>
+                </section>
+                <section>
+                    <h2 id="Initialization">Initialization</h2>
+                    <p><strong>Initialization</strong> gives a variable an initial value at the point when it is created, whereas <strong>assignment</strong> gives a variable a value at some point after it is created.</p>
+                    <p>The data type determines what kind of value an object will store.</p>
+                    <p>In modern C++, we prefer direct list initialization.</p>
+                    <h2 id="Undefined_B">Undefined Behaviour</h2>
+                    <p>
+                        It is the result of executing code whose behaviour is not well-defined by the language. The result can be anything, including something that appears to behave correctly.
+                    </p>
+                    <h2 id="Expression">Expression</h2>
+                    <p>
+                        An <strong>expression</strong> is a sequence of one or more literals, variables, operators, and function calls that calculates a value. The process of executing an expression is called <strong>evaluation</strong>.
+                    </p>
+                    <ul>
+                        <li><em>Statements</em> perform an action.</li>
+                        <li><em>Expressions</em> calculate a value.</li>
+                    </ul>
+                    <h2 id="Variables">Variables</h2>
+                    <p>Variables can be used to store the results of calculations that need to be used more than once.</p>
+                    <h2 id="DRY">Remember <abbr>DRY</abbr>!</h2>
+                    <p>Don't Repeat Yourself is a guideline in programming, not an absolute rule. If you find yourself repeating code, there might be a better way to do it, but not always.</p>
+                    <h2 id="Functions">Functions</h2>
+                    <ul>
+                        <li>Functions use copy initialization by default.</li>
+                        <li>Nested functions are not allowed.</li>
+                    </ul>
+                    <p>Function definitions should not be put in a header file. If a function definition appears in a header file that is included by two (or more) source files, the program can't be linked since the linker will see multiple copies of the function.</p>
+                    <p>
+                        Don't include functions in the same file as <em>main</em> if they need to be called from another file.
+                    </p>
+                    <p>
+                        In C++, use standard library header files without the <code>.h</code> extension. For <em>user-defined</em> headers, use <code>.h</code>. Always explicitly include header files; do not rely on transitive inclusion from other headers. Header guards prevent the contents of a header file from being included more than once in the same translation unit, but do not prevent them from being included in multiple separate project files.
+                    </p>
+                    <pre>
+            #ifndef ADD_H
+            #define ADD_H
+            int add(int x, int y);
+            #endif
+                    </pre>
+                    <p>If you change a header file, all files that use that header file will be recompiled. If the <code>-D</code> option names a macro without specifying its value, the value is taken to be 1. <code>-U</code> is used for <code>#undef</code>.</p>
+                    <h2 id="Strings">Strings</h2>
+                    <p>A string is represented by a pointer to a memory location that contains the first character, and the string terminates with a NUL character (<code>'\0'</code>). The characters are represented by integers (numerical codes - ASCII, Unicode, etc.).</p>
+                    <ul>
+                        <li>Remember the NUL character when allocating memory in C/C++ for a string. Use LENGTH + 1.</li>
+                    </ul>
+                    <h2 id="Command">Command Line Arguments</h2>
+                    <p>By convention, we use <var>argc</var> (argument count) and <var>argv</var> (argument vector).</p>
+                    <ul>
+                        <li><code>argv[0]</code> points to the name of the program.</li>
+                        <li><code>argv[1]</code> through <code>argv[argc - 1]</code> point to the remaining command line arguments.</li>
+                        <li><code>argv[argc]</code> is a NULL pointer.</li>
+                    </ul>
+                    <h2 id="Structures">Structures</h2>
+                    <p>The <em>=</em> operator can only be used with structures of compatible types.</p>
+                    <p>
+                        Compound Literal: <code>print_part((struct part){528, "Disk Drive", 10});</code> causes a <code>struct part</code> to be created on the fly and initialized with the given values. You can also use designated initializers:
+                    </p>
+                    <pre>
+            print_part((struct part){ .on_hand = 10,
+                                      .name = "Disk Drive",
+                                      .number = 528 });
+                    </pre>
+                    <p>If no initialization is provided, the rest of the members default to zero.</p>
+                    <h2 id="Enumerations">Enumerations</h2>
+                    <ul>
+                        <li>These are thinly disguised integers.</li>
+                        <li>It is dangerous to use integers as enumeration values.</li>
+                    </ul>
+                    <aside>For structures, unions, or enums to be compatible, they need to have the same names, appear in the same order, and either all have the same tag or none have a tag.</aside>
+                    <p>Compound literals are lvalues that can be modified, although doing so is rare.</p>
+                    <p>Trailing commas are legal in enums in C99 and make great subscripts.</p>
+                    <pre>
+            enum SUIT {CLUBS = 1, DIAMONDS = 2, HEARTS = 3, SPADES = 4};
+            enum EGA_COLORS {BLACK, LT_GRAY = 7, DK_GRAY, WHITE = 15};
+                    </pre>
+                    <h2 id="Break_down_prog">Breaking Down Programs</h2>
+                    <p>Instead of solving a single complex task, we break that task into multiple subtasks, each of which is individually easier to solve. If those subtasks are still difficult to solve, they can be broken down further. By continuously splitting complex tasks into simpler ones, you eventually get to a point where each individual task is manageable.</p>
+                    <ul>
+                        <li><em>Scope</em> is a compile-time property.</li>
+                        <li>A declaration is a statement that tells the compiler about the existence of an identifier. In C++, all definitions serve as declarations. Pure declarations are declarations that are not also definitions (such as function prototypes).</li>
+                        <li>A namespace guarantees that all identifiers within the namespace are unique. eg.: <code>std</code></li>
+                        <li>Directives are special instructions to the preprocessor. Directives start with <code>#</code> and end with a new line.</li>
+                        <li>A macro is a rule that defines how input text is converted to replacement output text.</li>
+                        <li>In header files, use <code>&lt; &gt;</code> for <em>system headers</em> and use <code>" "</code> for <em>user-defined headers</em>. For system headers, C++ does not use <code>.h</code>, while C does.</li>
+                        <li>Header guards prevent content from being included in a single file twice. They do not prevent content from being included into multiple different code files. (Hi-Lo analogy)</li>
+                    </ul>
+                    <h2 id="Casts">C++ Casts</h2>
+                    <ul>
+                        <li>Use casts only when necessary.</li>
+                        <li><code>static_cast&lt;&gt;()</code> was implemented so you can easily identify casts.</li>
+                        <li>Old <em>C-style</em> casts still work but are considered deprecated.</li>
+                    </ul>
+                    <h2 id="Stages">Stages</h2>
+                    <p>The various stages a program goes through when you compile it.</p>
+                    <ul>
+                        <li>Preprocessing</li>
+                        <li>Compiling</li>
+                        <li>Assembling</li>
+                        <li>Linking</li>
+                    </ul>
+                </section>
+            </div>
+        </main>
+        <div class="container">
+            <footer class="d-flex flex-wrap justify-content-between align-items-center py-3 my-4 border-top">
+                <div class="col-md-4 d-flex align-items-center">
+                    <a href="/" class="mb-3 me-2 mb-md-0 text-body-secondary text-decoration-none lh-1" aria-label="Bootstrap">
+                        <svg class="bi" width="30" height="24" aria-hidden="true">
+                            <use xlink:href="#bootstrap" />
+                        </svg>
+                    </a>
+                    <span class="mb-3 mb-md-0 text-body-secondary">Created by AE</span>
+                </div>
+
+                <!-- <ul class="nav col-md-4 justify-content-end list-unstyled d-flex">
+          <li class="ms-3"><a class="text-body-secondary" href="#" aria-label="Instagram"><svg class="bi" width="24" height="24" aria-hidden="true"><use xlink:href="#instagram"/></svg></a></li>
+          <li class="ms-3"><a class="text-body-secondary" href="#" aria-label="Facebook"><svg class="bi" width="24" height="24"><use xlink:href="#facebook"/></svg></a></li>
+        </ul> -->
+            </footer>
+        </div>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.bundle.min.js" integrity="sha384-k6d4wzSIapyDyv1kpU366/PK5hCdSbCRGRCMv+eplOQJWyd1fbcAu9OCUj5zNLiq" crossorigin="anonymous"></script>
+    </body>
+
+</html>

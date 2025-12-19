@@ -1,0 +1,26 @@
+HTML tags:
+<h1>
+<abbr>
+<p>
+<a>
+<ul>
+<main>
+<div>
+<code>
+<pre>
+<aside>
+<header>
+<footer>
+
+CSS properties:
+font-family
+font-size
+text-shadow
+width
+text-decoration
+padding
+border-bottom
+
+Brief descriptions:
+I used various components from Bootstrap make my site look more modern as well as looked at their examples and integrated them such as header, footer, off-canvas navbar and their custom classes.
+I used JavaScript to improve the navbar, create a dynamic list, random fact generator, notify on button press, etc.
